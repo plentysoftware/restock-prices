@@ -11,6 +11,9 @@
 
 | Shop | When | From the price helper phone | From phones | Phones | Waiting for a second phone | New prices |
 |---|---|---|---|---|---|---|
+| woolworths | 2026-12-09T17:00:22.483Z | 0 | 0 | 0 | 78 | 0 |
+| coles | 2026-12-09T17:00:25.619Z | 0 | 0 | 0 | 56 | 0 |
+| aldi | 2026-12-09T17:00:25.882Z | – | 0 | 0 | 35 | 0 |
 | costco | 2026-11-15T17:00:19.379Z | – | 0 | 0 | 347 | 0 |
 
 # Day-one downloads (what a phone downloads for each shop)
