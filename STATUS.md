@@ -11,9 +11,9 @@
 
 | Shop | When | From the price helper phone | From phones | Phones | Waiting for a second phone | New prices |
 |---|---|---|---|---|---|---|
-| woolworths | 2026-12-11T17:00:28.828Z | 0 | 0 | 0 | 40 | 0 |
-| coles | 2026-12-11T17:00:32.143Z | 0 | 272 | 1 | 55 | 82 |
-| aldi | 2026-12-11T17:00:32.655Z | – | 336 | 1 | 30 | 1 |
+| woolworths | 2026-12-12T17:00:22.217Z | 0 | 0 | 0 | 40 | 0 |
+| coles | 2026-12-12T17:00:25.869Z | 0 | 1 | 1 | 55 | 1 |
+| aldi | 2026-12-12T17:00:26.640Z | – | 109 | 2 | 30 | 0 |
 | costco | 2026-11-15T17:00:19.379Z | – | 0 | 0 | 347 | 0 |
 
 # Day-one downloads (what a phone downloads for each shop)
@@ -21,6 +21,6 @@
 | Shop | Products | 8 weeks | 6 months | 12 months |
 |---|---|---|---|---|
 | woolworths | 25007 | 245 KB | 519 KB | 800 KB |
-| coles | 25632 | 237 KB | 301 KB | 368 KB |
+| coles | 25632 | 237 KB | 300 KB | 368 KB |
 | aldi | 3114 | 18 KB | 18 KB | 18 KB |
 | costco | 1580 | 8 KB | 8 KB | 8 KB |
